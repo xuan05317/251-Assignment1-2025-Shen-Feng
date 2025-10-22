@@ -1,0 +1,10 @@
+default:
+  font:
+    name: "Arial"
+    size: 12
+    color: "#000000"
+  window:
+    width: 800
+    height: 600
+    title: "Massey Text Editor"
+  encoding: "UTF-8"SS
